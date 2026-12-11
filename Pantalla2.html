@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="es">
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width,initial-scale=1" name="viewport"/>
+  <title>
+   Crear cuenta | FraccLimpio
+  </title>
+  <link href="estilos.css" rel="stylesheet"/>
+ </head>
+ <body data-page="register">
+  <main class="auth">
+   <section class="auth-art">
+    <div style="font-size:54px">
+     🤝
+    </div>
+    <h1>
+     Tu voz cuenta.
+    </h1>
+    <p>
+     Reg&iacute;strate para reportar situaciones que afectan tu colonia y consultar su seguimiento.
+    </p>
+   </section>
+   <section class="auth-form">
+    <form class="card" id="register">
+     <h2>
+      Crear cuenta vecinal
+     </h2>
+     <div class="field">
+      <label>
+       Nombre
+      </label>
+      <input id="name" maxlength="70" required=""/>
+     </div>
+     <div class="field" style="margin-top:12px">
+      <label>
+       Correo electr&oacute;nico
+      </label>
+      <input id="email" required="" type="email"/>
+     </div>
+     <div class="field" style="margin-top:12px">
+      <label>
+       N&uacute;mero de casa (opcional)
+      </label>
+      <input id="house"/>
+     </div>
+     <div class="field" style="margin-top:12px">
+      <label>
+       Contrase&ntilde;a
+      </label>
+      <input id="password" minlength="6" required="" type="password"/>
+     </div>
+     <div class="field" style="margin-top:12px">
+      <label>
+       Confirmar contrase&ntilde;a
+      </label>
+      <input id="confirm" required="" type="password"/>
+     </div>
+     <div class="actions">
+      <button>
+       Crear cuenta
+      </button>
+      <a class="btn secondary" href="index.html">
+       Volver
+      </a>
+     </div>
+    </form>
+   </section>
+  </main>
+  <script src="app.js">
+  </script>
+ </body>
+</html>
